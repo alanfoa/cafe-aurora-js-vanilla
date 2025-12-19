@@ -1,0 +1,71 @@
+{
+  "productos": [
+    {
+      "nombre": "Café Americano",
+      "precio": "1800"
+    },
+    {
+      "nombre": "Café con Leche",
+      "precio": "2200"
+    },
+    {
+      "nombre": "Capuchino",
+      "precio": "2500"
+    },
+    {
+      "nombre": "Flat White Cremoso",
+      "precio": "2800"
+    },
+    {
+      "nombre": "Espresso Doble",
+      "precio": "2300"
+    },
+    {
+      "nombre": "Latte Vainilla",
+      "precio": "2700"
+    },
+    {
+      "nombre": "Macchiato Tradicional",
+      "precio": "2400"
+    },
+    {
+      "nombre": "Mocha de Avellanas",
+      "precio": "2900"
+    },
+    {
+      "nombre": "Affogato",
+      "precio": "3000"
+    },
+    {
+      "nombre": "Cold Brew con Naranja",
+      "precio": "2600"
+    },
+    {
+      "nombre": "Capuchoco",
+      "precio": "2550"
+    },
+    {
+      "nombre": "Latte de Caramelo Salado",
+      "precio": "2750"
+    },
+    {
+      "nombre": "Café Tónico",
+      "precio": "2650"
+    },
+    {
+      "nombre": "Choco Menta Latte",
+      "precio": "2850"
+    },
+    {
+      "nombre": "Espresso con Canela y Miel",
+      "precio": "2450"
+    }
+  ],
+  "recomendaciones": [
+    {
+      "nombre": "Flat White Cremoso",
+      "descripcion": "Doble espresso con una capa fina de leche microespumada. Suave, cremoso y con sabor intenso.",
+      "imagen": "img/cafe-recomendado.jpg"
+    }
+  ]
+}
